@@ -1,3 +1,13 @@
+# pen-muse — an AI language coach inside a translation pen
+
+pen-muse repurposes an iFLYTEK S11 translation pen (AIP-S11) as a daily AI language coach. The pen only records, plays and displays; the brain runs on your Mac. A Python bridge handles dual-channel speech recognition (Chinese, plus Korean for shadowing scores), routes answers through your own OpenAI-compatible model chain with automatic fallback, and synthesizes speech locally. Lessons follow a fixed format — original sentence, book translation, vocabulary, pronunciation, shadowing — and progress survives restarts.
+
+Status: the author's own daily-use setup, published as-is. MIT licensed. Planned: Grok API as an additional route in the model chain.
+
+中文說明見下方。
+
+---
+
 # pen-muse：把 muse 装进讯飞翻译笔 S11
 
 一支翻译笔，本来只会做一件事：你说话，它翻译。
